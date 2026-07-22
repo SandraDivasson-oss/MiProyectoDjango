@@ -1,0 +1,112 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilo general */
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh; /* ocupa toda la pantalla */
+    background: linear-gradient(
+        to bottom,
+        #74acdf 33%,   /* celeste arriba */
+        #ffffff 33%,   /* blanco en el medio */
+        #ffffff 66%,
+        #74acdf 66%    /* celeste abajo */
+    );
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+}
+
+.contenedor {
+    max-width: 800px;
+    margin: 40px auto;
+    text-align: justify;
+}
+
+.sol {
+    float: left;
+    width: 200px;
+    height: 200px;
+    shape-outside: circle(50%);
+    clip-path: circle(50%);
+    margin: 20px;
+}
+
+
+
+/* Navbar */
+nav {
+    background-color: #0e0508;
+    width: 100%;
+    padding: 10px 20px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-around;
+}
+
+nav ul li {
+    margin-right: 20px;
+}
+
+nav ul li a {
+    color: #ecf0f1;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #1abc9c;
+}
+
+/* Contenido principal */
+main {
+    flex: 1; 
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 18px;
+}
+
+/* Footer */
+footer {
+    background-color: #0d070e;
+    color: #ecf0f1;
+    text-align: center;
+    padding: 15px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    margin-top: 30px;
+}
+#banner {
+    position: fixed;
+    bottom: 60px; /* lo coloca arriba del footer */
+    left: 0;
+    background: rgb(42, 195, 209);
+    color: black;
+    padding: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    border: 2px solid rgb(39, 7, 225);
+    z-index: 9999; /* encima de todo */
+    transition: background-color 0.5s ease;
+}

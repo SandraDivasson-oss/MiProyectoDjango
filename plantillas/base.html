@@ -1,0 +1,29 @@
+<!-- Aca llamo a la carpeta de estilo-->
+{% load static %}
+<!-- HTML:5 atajo-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block titulo %}Mi Sitio Web{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'css/estilo.css' %}">
+    <script src="{% static 'js/app.js' %}" defer></script>
+
+</head>
+<body>
+<!-- Aqui se inyecta el contenido especifico de cada pagina-->
+    {% include 'componentes/navbar.html' %}
+    <main>
+        {% block contenido %}
+        <!-- Contenido específico de cada página -->
+
+        {% endblock %}  
+        <div id="banner">¡MALVINAS ARGENTINAS!</div>
+    </main>
+    {% include 'componentes/footer.html' %}
+    
+</body>
+
+</html>
+

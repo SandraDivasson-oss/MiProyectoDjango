@@ -1,0 +1,36 @@
+# --- Python ---
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.so
+
+# --- Entorno virtual ---
+venv/
+env/
+.venv/
+
+# --- Django ---
+db.sqlite3
+*.log
+media/              # archivos subidos por usuarios
+staticfiles/        # carpeta generada por collectstatic
+
+# --- Configuración sensible ---
+*.env               # variables de entorno (SECRET_KEY, DB, etc.)
+.env.local
+.env.production
+.env.development
+
+# --- Migraciones (opcional, si no querés subirlas) ---
+*/migrations/__pycache__/
+*/migrations/*.py
+
+# --- IDEs y editores ---
+.vscode/
+.idea/
+*.swp
+
+# --- Sistema ---
+.DS_Store
+Thumbs.db
